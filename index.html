@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Texto animado</title>
+<style>
+  body {
+    background: #111;
+    color: #fff;
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  h1 {
+    font-size: 3em;
+    animation: parpadeo 1.5s infinite alternate;
+  }
+  @keyframes parpadeo {
+    from { opacity: 1; transform: scale(1); color: #0ff; }
+    to { opacity: 0.5; transform: scale(1.1); color: #f0f; }
+  }
+</style>
+</head>
+<body>
+  <h1>PAGA EL BOCADILLO, MOROSO</h1>
+</body>
+</html>
